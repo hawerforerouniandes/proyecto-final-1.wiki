@@ -23,3 +23,5 @@
 - Evaluación de desempeño: funcionalidad para que se evalué periódicamente a los candidatos seleccionados y se detecten a tiempo posible problemas en el equipo de trabajo.
 - Registro de horas: Funcionalidad para registro horas del empleado
 - Generación cuentas de cobro: Generación cuentas de cobro empleados
+
+## Portal móvil
