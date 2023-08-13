@@ -12,3 +12,5 @@ Bienvenidos a la Wiki del proyecto de nuestro equipo de trabajo
 |Jael Alexander Rivera Oviedo | ja.riverao1@uniandes.edu.co  | ja-rivera94 |	
 
 ----
+### Documentación
+- [Epicas y features](Epicas-features)
