@@ -9,3 +9,9 @@
 - Creación de equipos: Habilitar la creación de fichas de personas de la empresa que participarán en proyectos junto con los recursos contratados de ABC
 
 ### 2. Evaluación y selección de candidatos
+- Búsqueda de Candidatos: Permite a las empresas buscar candidatos según criterios técnicos y personales específicos (motor de emparejamiento)
+- Programación de pruebas:  Permitir a los usuarios programar evaluaciones técnicas y psicológicas  para candidatos individuales y grupos de candidatos
+- Creación automatica de la infraestructura: Desarrollar un sistema que, al programar una prueba, automáticamente cree la infraestructura requerida en la nube, incluyendo servidores y entornos de desarrollo
+- Evaluación técnica: Permite evaluar los conocimientos teóricos del candidatos de forma adaptativa
+- Evaluación psicológica: Permite identificar las características principales del candidato a nivel de habilidades blandas
+- Evaluación de idioma: Analizar automáticamente las grabaciones y escritura de entrevistas en idiomas específicos para evaluar el nivel de conocimiento y fluidez
