@@ -1,8 +1,8 @@
-## Proyecto Final 1
+# Proyecto Final 1
 
 Bienvenidos a la Wiki del proyecto de nuestro equipo de trabajo
 
-### Integrantes
+## Integrantes
 
 |Nombre  |Correo   | Github user
 |---|---|---|
@@ -12,6 +12,6 @@ Bienvenidos a la Wiki del proyecto de nuestro equipo de trabajo
 |Jael Alexander Rivera Oviedo | ja.riverao1@uniandes.edu.co  | ja-rivera94 |	
 
 ----
-### Documentación
-## Semana 1
+## Documentación
+### Semana 1
 - [Epicas y features](Epicas-features)
