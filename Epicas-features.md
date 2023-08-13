@@ -18,9 +18,9 @@
 
 ### 3. Análisis y resultados
 - Generación de informes: Crear informes automatizados que resuman los resultados de todas las evaluaciones, incluyendo habilidades técnicas, habilidades blandas y personalidad.
+- Evaluación de desempeño: funcionalidad para que se evalué periódicamente a los candidatos seleccionados y se detecten a tiempo posible problemas en el equipo de trabajo.
 
 ### 4. Gestión de nomina
-- Evaluación de desempeño: funcionalidad para que se evalué periódicamente a los candidatos seleccionados y se detecten a tiempo posible problemas en el equipo de trabajo.
 - Registro de horas: Funcionalidad para registro horas del empleado
 - Generación cuentas de cobro: Generación cuentas de cobro empleados
 
