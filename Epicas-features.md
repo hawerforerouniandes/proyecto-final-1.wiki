@@ -15,3 +15,6 @@
 - Evaluación técnica: Permite evaluar los conocimientos teóricos del candidatos de forma adaptativa
 - Evaluación psicológica: Permite identificar las características principales del candidato a nivel de habilidades blandas
 - Evaluación de idioma: Analizar automáticamente las grabaciones y escritura de entrevistas en idiomas específicos para evaluar el nivel de conocimiento y fluidez
+
+### 3. Análisis y resultados
+- Generación de informes: Crear informes automatizados que resuman los resultados de todas las evaluaciones, incluyendo habilidades técnicas, habilidades blandas y personalidad.
