@@ -16,3 +16,7 @@ Bienvenidos a la Wiki del proyecto de nuestro equipo de trabajo
 ### Semana 1
 - [Acta de constitución](https://uniandes-my.sharepoint.com/:b:/g/personal/h_foreror_uniandes_edu_co/EebYaAi4j1VAoSANe2OqD3UBF7_DXSBsGeEDCEAhiZjgdA?e=MGuHw4)
 - [Epicas y features](https://misofinalgrupo14.atlassian.net/jira/software/projects/AB/boards/1/timeline)
+### Semana 2
+- EDT
+- Objetivos, restricciones y requisitos de calidad 
+- Historias de arquitectura
