@@ -14,4 +14,4 @@ Bienvenidos a la Wiki del proyecto de nuestro equipo de trabajo
 ----
 ## Documentación
 ### Semana 1
-- [Epicas y features](Epicas-features)
+- [Epicas y features](https://misofinalgrupo14.atlassian.net/jira/software/projects/AB/boards/1/timeline)
