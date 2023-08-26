@@ -14,8 +14,9 @@ Bienvenidos a la Wiki del proyecto de nuestro equipo de trabajo
 ----
 ## Documentación
 ### Semana 1
-- [Acta de constitución](https://uniandes-my.sharepoint.com/:b:/g/personal/h_foreror_uniandes_edu_co/EebYaAi4j1VAoSANe2OqD3UBF7_DXSBsGeEDCEAhiZjgdA?e=MGuHw4)
+- [Acta de constitución](https://uniandes-my.sharepoint.com/:w:/g/personal/h_foreror_uniandes_edu_co/ERhiKDUvwM5Pt0S53CQ62qwB1x125eVEAU8PDFC4GHRuwg?e=4m3WBZ)
 - [Epicas y features](https://misofinalgrupo14.atlassian.net/jira/software/projects/AB/boards/1/timeline)
+- [Video de evidencias(https://uniandes.voicethread.com/myvoice/thread/23317258)
 ### Semana 2
 - EDT
 - Objetivos, restricciones y requisitos de calidad 
