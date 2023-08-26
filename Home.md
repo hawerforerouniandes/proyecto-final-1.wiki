@@ -25,3 +25,4 @@ Bienvenidos a la Wiki del proyecto de nuestro equipo de trabajo
 - [Visión de arquitectura](https://uniandes-my.sharepoint.com/:p:/g/personal/h_foreror_uniandes_edu_co/Eau1gOmNX5RGsRzx0NOrI1MBfDVanFlLDAm1cgeJt6RvTg?e=UcodZa)
 - [Video de evidencias](https://uniandes.voicethread.com/myvoice/thread/23362226/)
 ### Semana 3
+- [Escenarios de calidad](https://uniandes-my.sharepoint.com/:w:/g/personal/h_foreror_uniandes_edu_co/EYCoFU5oe0pPvBGDuFO4WTcBp3Q3D3tLKDofcG79smMKjg?e=bd2iaL)
